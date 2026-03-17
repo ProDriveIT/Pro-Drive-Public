@@ -1,0 +1,124 @@
+*** Don't Delete this One ***
+SENSITIVE: This file contains credentials and secrets. Consider moving to a secure vault and removing from repo.
+
+
+Cheesmans admin account: Epic-Tan-Koi
+
+
+Inforcer API: ab925d3ffd62446298fd9d8f65af9755
+
+
+
+CSL VPN AUTHPOINT
+
+Password: Suave-Lemon-Dove
+Username: james.stock
+
+
+
+
+
+mmills@cheesman.co.uk
+Fast-Tan-Pup
+
+KCossington@cheesman.co.uk
+Able-Maroon-Fox
+
+
+-----------------------------------------------------
+
+
+Cheesman-AVD-Monitoring
+Application (client) ID: 1f100e63-f147-4683-aafe-fa7127fde4e2
+Object ID: c55f50b5-6bff-46b8-a57f-46d08bdbf091
+Directory (tenant) ID: 2106f27c-fb2e-4787-b960-3dc6aac54826
+Secret: (use env var or secure storage - do not commit)
+
+Subscription ID: fb8c75fd-6b99-44d1-b127-06b4c3e4c816
+
+Hostpool: hp-ca-avd-g2
+Resource Group: rg-ca-prod-uksouth-001
+
+
+-------------------------------------------------
+
+
+Stewart-AVD-Monitoring
+Application (client) ID:3c59df24-86d4-4ee9-8708-1c7b39320cc7
+Object ID:cd5f1b4d-8ca2-4c76-8e50-2f86a70f339d
+Directory (tenant) ID:83e3a4bb-4e4a-4596-8b25-93c50b0f5d40
+Secret: (use env var or secure storage - do not commit)
+Subscription ID: 91d48d6e-9581-4df4-a026-464177b70197
+HostPool: hp-sc-avd-gen2-uks
+Resource Group: rg-avd-prod-uks-001
+
+
+https://api.speech.com/
+
+
+
+
+Name                                                                        User                          
+----                                                                        ----                          
+7-Zip 25.01 (x64 edition)                                                   [SYSTEM]                      
+ABS PDF Install                                                             [SYSTEM]                      
+Adobe Acrobat (64-bit)                                                      [SYSTEM]                      
+Adobe Refresh Manager                                                       [SYSTEM]                      
+DeskDirector Portal                                                         [SYSTEM]                      
+EBankingCoreInstaller                                                       [SYSTEM]                      
+Google Chrome                                                               [SYSTEM]                      
+HP PC Hardware Diagnostics UEFI                                             [SYSTEM]                      
+HP System Default Settings                                                  [SYSTEM]                      
+ICS                                                                         [SYSTEM]                      
+Microsoft .NET Host - 6.0.36 (x64)                                          [SYSTEM]                      
+Microsoft .NET Host - 8.0.22 (x64)                                          [SYSTEM]                      
+Microsoft .NET Host FX Resolver - 6.0.36 (x64)                              [SYSTEM]                      
+Microsoft .NET Host FX Resolver - 8.0.22 (x64)                              [SYSTEM]                      
+Microsoft .NET Runtime - 6.0.36 (x64)                                       [SYSTEM]                      
+Microsoft .NET Runtime - 8.0.22 (x64)                                       [SYSTEM]                      
+Microsoft Edge                                                              [SYSTEM]                      
+Microsoft Intune Management Extension                                       [SYSTEM]                      
+Microsoft OLE DB Driver for SQL Server                                      [SYSTEM]                      
+Microsoft Teams Meeting Add-in for Microsoft Office                         [SYSTEM]                      
+Microsoft Update Health Tools                                               [SYSTEM]                      
+Microsoft Visual C++ 2015-2022 Redistributable (x64) - 14.44.35211          [SYSTEM]                      
+Microsoft Visual C++ 2015-2022 Redistributable (x86) - 14.44.35211          [SYSTEM]                      
+Microsoft Visual C++ 2022 X64 Additional Runtime - 14.44.35211              [SYSTEM]                      
+Microsoft Visual C++ 2022 X64 Minimum Runtime - 14.44.35211                 [SYSTEM]                      
+Microsoft Visual C++ 2022 X86 Additional Runtime - 14.44.35211              [SYSTEM]                      
+Microsoft Visual C++ 2022 X86 Minimum Runtime - 14.44.35211                 [SYSTEM]                      
+Microsoft Windows Desktop Runtime - 6.0.36 (x64)                            [SYSTEM]                      
+Microsoft Windows Desktop Runtime - 6.0.36 (x64)                            [SYSTEM]                      
+Microsoft Windows Desktop Runtime - 8.0.22 (x64)                            [SYSTEM]                      
+Microsoft Windows Desktop Runtime - 8.0.22 (x64)                            [SYSTEM]                      
+Office 16 Click-to-Run Extensibility Component                              [SYSTEM]                      
+Office 16 Click-to-Run Licensing Component                                  [SYSTEM]                      
+QuickBooks                                                                  [SYSTEM]                      
+QuickBooks Pro 2017                                                         [SYSTEM]                      
+QuickBooks Runtime Redistributable                                          [SYSTEM]                      
+Quickpass Agent                                                             [SYSTEM]                      
+Quickpass Agent (64-bit)                                                    [SYSTEM]                      
+Realtek USB Audio                                                           [SYSTEM]                      
+Remote Desktop                                                              [SYSTEM]                      
+Sage 50 Accounts Data Access Components x64                                 [SYSTEM]                      
+Sage 50 Accounts Lockstep 64 bit                                            [SYSTEM]                      
+Sage 50 Accounts ODBC 64 bit                                                [SYSTEM]                      
+Sage 50cloud Accounts                                                       [SYSTEM]                      
+Sage 50cloud Accounts                                                       [SYSTEM]                      
+Sage 50cloud Accounts Data Access Components                                [SYSTEM]                      
+Sage 50cloud Accounts ODBC 64 bit                                           [SYSTEM]                      
+Sage 50cloud Accounts Report Pack                                           [SYSTEM]                      
+Sage Migration Tool                                                         [SYSTEM]                      
+Sage Migration Tool                                                         [SYSTEM]                      
+SAP Crystal Reports runtime engine for .NET Framework (32-bit)              [SYSTEM]                      
+Teams Machine-Wide Installer                                                [SYSTEM]                      
+Thomson Reuters Authenticator Browser Handler                               [SYSTEM]                      
+Webex                                                                       [SYSTEM]                      
+Windows 10 Update Assistant                                                 [SYSTEM]                      
+Windows 11 Installation Assistant                                           [SYSTEM]                      
+Windows Autopatch Client Broker                                             [SYSTEM]                      
+Windows PC Health Check                                                     [SYSTEM]                      
+Winget-Autoupdate-aaS                                                       [SYSTEM]                      
+Xerox Desktop Print Experience 8.5                                          [SYSTEM]                      
+Xerox Workplace Cloud Client                                                [SYSTEM]                      
+Zoom Workplace (64-bit)                                                     [SYSTEM]                      
